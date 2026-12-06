@@ -1,0 +1,2 @@
+betfairlightweight>=2.20.0
+psycopg[binary]>=3.1
